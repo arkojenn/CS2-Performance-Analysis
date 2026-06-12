@@ -1,2 +1,2 @@
 # CS2-Performance-Analysis
-Analysis of correlations between CS2 game outcomes and map played, teammates, and non-game-related factors
+SQL and Power BI analysis of personal CS2 match data with Phillies game day correlations
